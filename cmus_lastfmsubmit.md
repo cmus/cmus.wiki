@@ -1,4 +1,4 @@
-Use this script to scrobble using lastfmsubmitd. This is just a draft and doesn't really work, because it has to monitor the playing state.
+Use this script to scrobble using [lastfmsubmitd](http://www.red-bean.com/decklin/lastfmsubmitd/). This is just a draft and doesn't really work, because it has to monitor the playing state.
 
 ```bash
 #!/bin/bash
