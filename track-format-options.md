@@ -26,7 +26,7 @@ Add more format options to cmus, loosely modeled after foobar2000.
 
 ###Technical
 
-vtool (e.g. “LAME3.97”)
+* tool (e.g. “LAME3.97”)
 * encoding (e.g. “lossy”)
 * tagtype (e.g. “id3v2”)
 * channels (e.g. “2”)
