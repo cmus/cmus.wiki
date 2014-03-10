@@ -3,7 +3,7 @@ Everybody is welcome to add more items to the list! Also consider creating a wik
 Next feature release
 
 * [CDDA support](http://github.com/cmus/cmus/wiki/CCDA-support)
-* more track format options
+* more [track format options](http://github.com/cmus/cmus/wiki/track-format-options)
   * I work on this — [Johannes](mailto:jargon@molb.org) 2011/04/27 19:51
 * playlist [tracks grouping](http://github.com/cmus/cmus/wiki/tracks-grouping) (a la foobar2000)
   * I work on this — [Johannes](mailto:jargon@molb.org) 2011/04/24 23:00
