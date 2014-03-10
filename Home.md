@@ -1,1 +1,16 @@
-Welcome to the cmus wiki!
+This wiki is a place for all extensions / useful scripts / hints related to the [C* Music Player](http://cmus.github.io). Everyone is welcome to add useful information!
+
+* [Packages, external bug reports and patches](http://github.com/cmus/cmus/wiki/cmus-packages)
+* [Roadmap / Wishlist / TODO](http://github.com/cmus/cmus/wiki/todo)
+* [Reviews / External help](http://github.com/cmus/cmus/wiki/reviews)
+
+###Extensions / useful scripts
+
+* [Status display programs](http://github.com/cmus/cmus/wiki/status-display-programs): Programs that display the current song or use this information to do other useful stuff.
+* [Bindable scripts](http://github.com/cmus/cmus/wiki/binding-scripts): Programs that are meant to be executed from within cmus and optionally bound to a key.
+* [Remote control frontends](http://github.com/cmus/cmus/wiki/remote-control): Frontends for remote controlling cmus.
+* [Themes](http://github.com/cmus/cmus/wiki/themes): Color themes for cmus
+* [Detachable cmus](http://github.com/cmus/cmus/wiki/detachable-cmus): Detach cmus in the background (aka “daemon” mode)
+* [lyvi](http://ok100.github.com/lyvi/): A lyrics-viewer that connects to cmus and many other players (using libglyr)
+
+Patches to the cmus source code which are not applied are collected here: [Third party patches](http://github.com/cmus/cmus/wiki/external-patches).
