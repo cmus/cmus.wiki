@@ -7,7 +7,7 @@ This wiki is a place for all extensions / useful scripts / hints related to the 
 ###Extensions / useful scripts
 
 * [Status display programs](http://github.com/cmus/cmus/wiki/status-display-programs): Programs that display the current song or use this information to do other useful stuff.
-* [Bindable scripts](http://github.com/cmus/cmus/wiki/binding-scripts): Programs that are meant to be executed from within cmus and optionally bound to a key.
+* [Bindable scripts](http://github.com/cmus/cmus/wiki/shell-scripts): Programs that are meant to be executed from within cmus and optionally bound to a key.
 * [Remote control frontends](http://github.com/cmus/cmus/wiki/remote-control): Frontends for remote controlling cmus.
 * [Themes](http://github.com/cmus/cmus/wiki/themes): Color themes for cmus
 * [Detachable cmus](http://github.com/cmus/cmus/wiki/detachable-cmus): Detach cmus in the background (aka “daemon” mode)
