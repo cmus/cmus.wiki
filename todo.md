@@ -40,5 +40,5 @@ Next feature release
 * Library view: When the cursor is on an artist in the left column, the right column is empty. Only after “space” and “j”, the respective artist's songs are shown (for the marked album). Wouldn't it be better to show all songs of all albums of the respective artist if the artist (but no album) is selected? (And only afterwards, after hitting “space” and “j”, to restrict the selection to one selected album?)
 * Views 1 and 2: Keyboard shortcuts for ”[While music is playing] Jump to next album/jump to next artist and play first song of album/artist”?
 * Playlist filtering through live-filters.
-* Expand file completion to work with shell redirects. (E.g. :run echo {} » /path/to/playlist)
+* Expand file completion to work with shell redirects. (E.g. ```:run echo {} » /path/to/playlist```)
 * Expand resume capabilities to include index within playlist, such that quitting/restarting in playlist mode will continue playlist from resumed track, instead of starting from beginning of playlist after playing resumed track.
