@@ -1,0 +1,55 @@
+These scripts are invoked on any status change of the player. Usually they are used to show the current playing song (e.g. to others in an instant messenger, or as popup in a window manager), but they can also do other stuff (e.g. populating the play queue with new songs).
+
+###Audio scrobbling (to e.g. Last.fm or Libre.fm)
+
+  * [CmuScrobbler](http://n.ethz.ch/~dflatz/cmuscrobbler/): a scrobbler in Python, supports [Now-Playing Notification](http://www.last.fm/api/submissions#np) ([cmuscrobbler.py](http://github.com/freshprince/cmuscrobbler/raw/master/cmuscrobbler.py)).
+  * [Post.FM](http://nex.scrapping.cc/post-fm/): a scrobbler in Perl ([post-fm](http://github.com/jkramer/post-fm/raw/master/post-fm)).
+  * [last-cmus](http://code.google.com/p/last-cmus/): another Python scrobbler ([last-cmus.py](http://last-cmus.googlecode.com/files/last-cmus.py))
+  * [cmusfm](http://arkq.awardspace.us/Multimedia/cmusfm/): a simple scrobbler written in C with Scrobbling 2.0 protocol support ([cmusfm-0.1.2.tar.bz2](http://arkq.awardspace.us/dl/?fid=phRMIy5Z))
+  * [cmus_lastfmsubmit](http://github.com/cmus/cmus/wiki/cmus_lastfmsubmit): a simple script that allows cmus to scrobble to [lastfmsubmitd](http://www.red-bean.com/decklin/lastfmsubmitd/).
+  * [cmuslastfm](http://dp.nonoo.hu/scrobbling-from-command-line/): a scrobbler in PHP, with ID3 tag v1/v2 and now playing support
+
+###Dynamic playlists
+
+  * [cmus_add_similar](http://github.com/weisslj/cmus_lastfm_autoadd): uses Last.fm similar artists to fill the playlist or play queue ([cmus_add_similar.py](http://github.com/weisslj/cmus_lastfm_autoadd/raw/master/cmus_add_similar.py)).
+
+
+###Display current track info on screen
+
+  * Systray: Use a script such as [status_display_short_text.sh](http://github.com/cmus/cmus/wiki/status_display_short_text.sh) to generate a short, readable status line, pipe that (through a fifo) to https://gitorious.org/jasonwoof/now-playing-d|now-playing-d
+  * Conky: [blog post 1](http://v3gard.com/2011/01/getting-cmus-to-cooperate-with-conky/), [blog post 2 (german)](http://blog.256bit.org/archives/714-cmus-in-conky-integrieren.html), [wiki (german)](http://wiki.ubuntuusers.de/Conky/Audio-Anzeigen#cmus)
+  * GNOME/Unity (via ''notify-send'' command) — [[status_diplay_notify_send.py]]
+  * [[Awesome DM widget]]
+  * Display status via desktop notification with album art [[cmus_status.py]]
+  * Mac OS X: simple GUI for cmus, provides playback commands, seek and volume adjust - Apple Remote control supported. - [[https://github.com/moonwave99/CMusRemote]]
+  * Alternative status with album-art via desktop notification [[cmus_status.rb]]
+  * [awesome](https://awesome.naquadah.org/)-WM-specific status display via desktop notification ([Naughty](http://awesome.naquadah.org/wiki/Naughty)), allowing cmus-specific placement, sizing, style etc. [[naughty_status.rb]]
+
+###Instant messengers
+
+  * Gaim: [cmus-updategaim.py](http://gitorious.org/cmus/cmus/blobs/master/contrib/cmus-updategaim.py)
+  * Pidgin: [cmus-updatepidgin.py](http://gitorious.org/cmus/cmus/blobs/master/contrib/cmus-updatepidgin.py)
+
+Miscellaneous
+
+  * Focus follows playback: [[cmus_follow_playback]]
+  * Mac OS X: Send status updates to iTunes-aware apps - [[itunes_notify.c]]
+
+##Usage / Installation
+
+To use the programs, download them and make them executable:
+
+```bash
+chmod a+x downloaded-file
+```
+
+To use multiple programs, create a shell script, e.g. ~/.cmus/status_display_program.sh, that starts all wanted programs:
+```bash
+#!/bin/sh
+program1 "$@" &
+program2 "$@" &</code>
+```
+Then in cmus, set the ```display_status_program``` variable to the path of the program or wrapper script:
+```
+  :set status_display_program=/home/user/.cmus/status_display_program.sh
+```
