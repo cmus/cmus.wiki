@@ -1,4 +1,4 @@
-Add more format options to cmus, loosely modeled after foobar2000.
+Add more format options to cmus, loosely modeled after [foobar2000](http://wiki.hydrogenaudio.org/index.php?title=Foobar2000:Title_Formatting_Reference#Track_info).
 
 ##Already implemented
 
