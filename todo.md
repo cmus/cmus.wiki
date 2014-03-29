@@ -11,6 +11,7 @@ Next feature release
   * I work on this — [Johannes](mailto:jargon@molb.org) 2011/12/13 09:44
 * cuesheet (.flac + .cue) support
   * First implementation is already done — please test the current git version and report your experience!
+* JACK Audio support — [nefthy](mailto:nefthy-cmus@nefthy.de)
 
 ###Future
 
@@ -29,8 +30,7 @@ Next feature release
   * Alt/Ctrl should be already working (M-X, C-X / ^X), if not, please file an issue!
   * As far as I know, Hyper/Super are not supported for ncurses (please add information if you think it is!)
 * On view 1, it would allow better color customization being able to set the background color of the right and left panel idependently, rigth now, theres only one background property for both. Maybe a backgroud property for the left panel, and the right panel using the current background property, which applies to the other views too.
-* JACK Audio support
-  * I [work](https://gitorious.org/clone-factory/cmus) on this — [Futuro](mailto:evan@cs.umn.edu) 2011/09/25 13:00
+
 * daemon mode
   * I've written a [wiki page](http://github.com/cmus/cmus/wiki/detachable-cmus) that explains how to simply add detach/reattach functionality to cmus.
 * Better stream management: Own view for (radio) streams? (They especially don't fit into view 2 since their first tag columns - tags 1 and 2? - are empty.)
