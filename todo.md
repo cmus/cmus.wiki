@@ -11,7 +11,7 @@ Next feature release
   * I work on this — [Johannes](mailto:jargon@molb.org) 2011/12/13 09:44
 * cuesheet (.flac + .cue) support
   * First implementation is already done — please test the current git version and report your experience!
-* JACK Audio support — [nefthy](mailto:nefthy-cmus@nefthy.de)
+* JACK Audio support — [nefthy](mailto:nefthy-cmus@nefthy.de) (done)
 
 ###Future
 
