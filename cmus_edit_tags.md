@@ -4,7 +4,7 @@ Here's the script:
 
 ```bash
 #!/bin/bash
-file="$(cmus-remote -Q | sed -ne '/file/s/file //pg')"
+file="$(cmus-remote -C 'echo {}')"
  
 if [ -f "$file" ]
 then
