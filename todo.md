@@ -6,12 +6,12 @@ Next feature release
 * [ ] more [track format options](http://github.com/cmus/cmus/wiki/track-format-options)
   * I work on this — [Johannes](mailto:jargon@molb.org) 2011/04/27 19:51
 * [ ] playlist [tracks grouping](http://github.com/cmus/cmus/wiki/tracks-grouping) (a la foobar2000)
-  * [ ] I work on this — [Johannes](mailto:jargon@molb.org) 2011/04/24 23:00
+  * I work on this — [Johannes](mailto:jargon@molb.org) 2011/04/24 23:00
 * [ ] better shuffle mode
   * I work on this — [Johannes](mailto:jargon@molb.org) 2011/12/13 09:44
 * [ ] cuesheet (.flac + .cue) support
   * First implementation is already done — please test the current git version and report your experience!
-* [ ] JACK Audio support — [nefthy](mailto:nefthy-cmus@nefthy.de) (done)
+* [x] JACK Audio support — [nefthy](mailto:nefthy-cmus@nefthy.de) (done)
 
 ###Future
 
