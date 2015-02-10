@@ -76,3 +76,26 @@ vicious.register(cmus_widget, vicious.widgets.cmus,
         end
     end, 7)
 --}}}
+```
+
+Then look for mywibox defined somewhere in _rc.lua_ and add cmus_widget
+
+```lua
+    -- Add widgets to the wibox - order matters
+    mywibox[s].widgets = {
+        {
+            mylauncher,
+            mytaglist[s],
+            mypromptbox[s],
+            layout = awful.widget.layout.horizontal.leftright
+        },
+        mylayoutbox[s],
+        mytextclock,
+        -- Add the cmus_widget to the wibox
+        cmus_widget,
+        -- --------------------------------
+        s == 1 and mysystray or nil,
+        mytasklist[s],
+        layout = awful.widget.layout.horizontal.rightleft
+    }
+```
