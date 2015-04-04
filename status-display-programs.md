@@ -3,11 +3,12 @@ These scripts are invoked on any status change of the player. Usually they are u
 ###Audio scrobbling (to e.g. Last.fm or Libre.fm)
 
   * [CmuScrobbler](http://n.ethz.ch/~dflatz/cmuscrobbler/): a scrobbler in Python, supports [Now-Playing Notification](http://www.last.fm/api/submissions#np) ([cmuscrobbler.py](http://github.com/freshprince/cmuscrobbler/raw/master/cmuscrobbler.py)).
-  * [Post.FM](http://nex.scrapping.cc/post-fm/): a scrobbler in Perl ([post-fm](http://github.com/jkramer/post-fm/raw/master/post-fm)).
-  * [last-cmus](http://code.google.com/p/last-cmus/): another Python scrobbler ([last-cmus.py](http://last-cmus.googlecode.com/files/last-cmus.py))
   * [cmusfm](https://github.com/Arkq/cmusfm): a simple scrobbler written in C with Scrobbling 2.0 protocol support
   * [cmus_lastfmsubmit](http://github.com/cmus/cmus/wiki/cmus_lastfmsubmit): a simple script that allows cmus to scrobble to [lastfmsubmitd](http://www.red-bean.com/decklin/lastfmsubmitd/).
   * [cmuslastfm](http://dp.nonoo.hu/scrobbling-from-command-line/): a scrobbler in PHP, with ID3 tag v1/v2 and now playing support
+Old:
+  * [Post.FM](http://nex.scrapping.cc/post-fm/): a scrobbler in Perl ([post-fm](http://github.com/jkramer/post-fm/raw/master/post-fm)).
+  * [last-cmus](http://code.google.com/p/last-cmus/): another Python scrobbler ([last-cmus.py](http://last-cmus.googlecode.com/files/last-cmus.py))
 
 ###Dynamic playlists
 
