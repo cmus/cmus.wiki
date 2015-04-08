@@ -1,6 +1,6 @@
 This section contains links to cmus reviews, blog posts, etc.
 
-* [matthieukeller.com/blog](http://www.matthieukeller.com/blog/2015/01/21/compiling-cmus-for-cygwin.html) (2015)
+* [matthieukeller.com/blog](http://www.matthieukeller.com/2015/01/21/compiling-cmus-for-cygwin.html) (2015)
 * [mupuf.org/blog](http://mupuf.org/blog/article/51/) (2011)
 * [askubuntu.com](http://askubuntu.com/questions/44443/command-line-audio-players/) (2011)
 * [mmuer.info](http://www.mmuer.info/cmus.html) (2011)
