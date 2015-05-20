@@ -20,7 +20,7 @@ Old
 ###Display current track info on screen
 
   * Systray: Use a script such as [status_display_short_text.sh](http://github.com/cmus/cmus/wiki/status_display_short_text.sh) to generate a short, readable status line, pipe that (through a fifo) to https://gitorious.org/jasonwoof/now-playing-d|now-playing-d
-  * Conky: [blog post 1](http://v3gard.com/2011/01/getting-cmus-to-cooperate-with-conky/), [blog post 2 (german)](http://blog.256bit.org/archives/714-cmus-in-conky-integrieren.html), [wiki (german)](http://wiki.ubuntuusers.de/Conky/Audio-Anzeigen#cmus), [first script fixed to stop album artist showing](http://pastebin.com/QGsFkfAX)
+  * Conky: [blog post 1](http://v3gard.com/2011/01/getting-cmus-to-cooperate-with-conky/), [blog post 2 (german)](http://blog.256bit.org/archives/714-cmus-in-conky-integrieren.html), [wiki (german)](http://wiki.ubuntuusers.de/Conky/Audio-Anzeigen#cmus), [first script fixed to stop wrong info being displayed](http://pastebin.com/WaxZR9Gq)
   * GNOME/Unity (via ''notify-send'' command) — [[status_diplay_notify_send.py]]
   * [[Awesome DM widget]]
   * Display status via desktop notification with album art [[cmus_status.py]]
