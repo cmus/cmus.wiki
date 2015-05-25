@@ -21,7 +21,7 @@ Next feature release
 * [ ] crossfade
 * [ ] different random modes (albums/artist/etc.)
 * [ ] 24bit mp3 (and possibly other formats) playback
-* [ ] [conditionals](http://github.com/cmus/cmus/wiki/conditionals) in format strings
+* [x] [conditionals](http://github.com/cmus/cmus/wiki/conditionals) in format strings
 * [ ] [Speaker fill](http://github.com/cmus/cmus/wiki/speaker-fill) (for 4, 5.1, etc. setups)
 * [ ] multiple playlists (at the same time)
 * [ ] ~~Last.FM support~~
