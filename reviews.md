@@ -1,6 +1,6 @@
 This section contains links to cmus reviews, blog posts, etc.
 
-* [matthieukeller.com/blog](http://matthieukeller.com/2015/01/compiling-cmus-for-cygwin.html) (2015)
+* [matthieukeller.com](http://matthieukeller.com/2015/01/compiling-cmus-for-cygwin.html) (2015)
 * [mupuf.org/blog](http://mupuf.org/blog/article/51/) (2011)
 * [askubuntu.com](http://askubuntu.com/questions/44443/command-line-audio-players/) (2011)
 * [mmuer.info](http://www.mmuer.info/cmus.html) (2011)
@@ -25,6 +25,7 @@ This section contains links to cmus reviews, blog posts, etc.
 
 This section contains links to cmus help pages / wikis / hints, etc.
 
+* [matthieukeller.com: compiling cmus for cygwin](http://matthieukeller.com/2015/01/compiling-cmus-for-cygwin.html) (2015)
 * [archlinux.me/peasantoid](http://archlinux.me/peasantoid/2009/05/16/cmus-text-based-music-player/) (2009)
 * [tuxarena.com](http://www.tuxarena.com/static/cmus_guide.php)
 * [wiki.archlinux.org](https://wiki.archlinux.org/index.php/Cmus)
