@@ -4,7 +4,7 @@ To install one of the themes, copy the file into your cmus home directory, in mo
 :colorscheme name_of_theme
 ```
 
-Some of this themes may require a terminal with 256 colors.
+Some of these themes may require a terminal with 256 colors.
 
 ### Itunes-like
 
