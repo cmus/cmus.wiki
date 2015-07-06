@@ -28,6 +28,7 @@ Old
   * Alternative status with album-art via desktop notification [[cmus_status.rb]]
   * [awesome](https://awesome.naquadah.org/)-WM-specific status display via desktop notification ([Naughty](http://awesome.naquadah.org/wiki/Naughty)), allowing cmus-specific placement, sizing, style etc. [[naughty_status.rb]]
   * For [dwm](http://dwm.suckless.org/) users: [xsetcmus.sh](https://github.com/ronno/scripts/blob/master/xsetcmus.sh) is shell script that echos the currently playing track data, which can be easily piped though xsetroot to display in the status bar.
+  * [cmus-cover-art](https://github.com/nogizhopaboroda/cmus-cover-art) - extract and display cover art of current track
 
 ###Instant messengers
 
