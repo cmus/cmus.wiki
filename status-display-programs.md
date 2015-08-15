@@ -7,11 +7,6 @@ These scripts are invoked on any status change of the player. Usually they are u
   * [cmus_lastfmsubmit](http://github.com/cmus/cmus/wiki/cmus_lastfmsubmit): a simple script that allows cmus to scrobble to [lastfmsubmitd](http://www.red-bean.com/decklin/lastfmsubmitd/).
   * [cmuslastfm](http://dp.nonoo.hu/scrobbling-from-command-line/): a scrobbler in PHP, with ID3 tag v1/v2 and now playing support
 
-Old
-
-  * [Post.FM](http://nex.scrapping.cc/post-fm/): a scrobbler in Perl ([post-fm](http://github.com/jkramer/post-fm/raw/master/post-fm)).
-  * [last-cmus](http://code.google.com/p/last-cmus/): another Python scrobbler ([last-cmus.py](http://last-cmus.googlecode.com/files/last-cmus.py))
-
 ###Dynamic playlists
 
   * [cmus_add_similar](http://github.com/weisslj/cmus_lastfm_autoadd): uses Last.fm similar artists to fill the playlist or play queue ([cmus_add_similar.py](http://github.com/weisslj/cmus_lastfm_autoadd/raw/master/cmus_add_similar.py)).
