@@ -13,6 +13,7 @@ This wiki is a place for all extensions / useful scripts / hints related to the 
 * [Detachable cmus](http://github.com/cmus/cmus/wiki/detachable-cmus): Detach cmus in the background (aka “daemon” mode)
 * [lyvi](http://ok100.github.com/lyvi/): A lyrics-viewer that connects to cmus and many other players (using libglyr)
 * [cmus-sync](https://github.com/samhal/cmus-sync): Synchronize a mobile device with the cmus playlist.
+* [cmus-mediakeys](https://github.com/nogizhopaboroda/cmus-mediakeys): Control cmus playback using global mediakeys.
 * [cmus-bundler](https://github.com/nogizhopaboroda/cmus-bundler): A plugins and themes bundler for cmus.
 
 Patches to the cmus source code which are not applied are collected here: [Third party patches](http://github.com/cmus/cmus/wiki/external-patches).
