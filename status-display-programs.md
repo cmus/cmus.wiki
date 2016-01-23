@@ -14,7 +14,8 @@ These scripts are invoked on any status change of the player. Usually they are u
 
 ###Display current track info on screen
 
-  * Systray: Use a script such as [status_display_short_text.sh](http://github.com/cmus/cmus/wiki/status_display_short_text.sh) to generate a short, readable status line, pipe that (through a fifo) to https://gitorious.org/jasonwoof/now-playing-d|now-playing-d
+  * Systray: Use a script such as [status_display_short_text.sh](http://github.com/cmus/cmus/wiki/status_display_short_text.sh) to generate a short, readable status line, pipe that (through a fifo) to
+[now-playing-d](https://jasonwoof.com/gitweb/?p=now-playing-d.git)
   * Conky: [blog post 1](http://v3gard.com/2011/01/getting-cmus-to-cooperate-with-conky/), [blog post 2 (german)](http://blog.256bit.org/archives/714-cmus-in-conky-integrieren.html), [wiki (german)](http://wiki.ubuntuusers.de/Conky/Audio-Anzeigen#cmus), [first script fixed to stop wrong info being displayed](http://pastebin.com/WaxZR9Gq), [Album art display for now playing] (https://github.com/TiredSounds/cmus-conky/blob/master/cmus-conky-art.sh)
   * GNOME/Unity (via ''notify-send'' command) — [[status_diplay_notify_send.py]]
   * [[Awesome DM widget]]
