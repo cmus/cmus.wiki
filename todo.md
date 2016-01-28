@@ -41,3 +41,4 @@ Next feature release
 * [ ] Playlist filtering through live-filters.
 * [ ] Expand file completion to work with shell redirects. (E.g. ```:run echo {} » /path/to/playlist```)
 * [ ] Expand resume capabilities to include index within playlist, such that quitting/restarting in playlist mode will continue playlist from resumed track, instead of starting from beginning of playlist after playing resumed track.
+* [ ] New field for date added to library, would allow creation of "Recently Added", etc playlists
