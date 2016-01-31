@@ -59,7 +59,7 @@ setmetatable(_M, { __call = function(_, ...) return worker(...) end })
 
 Then you need to include cmus_widget call to main awesome cofig file (rc.lua) like this:
 
-_rc.lua_
+_rc.lua (awesome 3.4)_
 ```lua
 -- {{{ Cmus info
 musicicon = widget({ type = "imagebox" })
@@ -77,7 +77,24 @@ vicious.register(cmus_widget, vicious.widgets.cmus,
     end, 7)
 --}}}
 ```
-
+_rc.lua (awesome 3.5)_
+```lua
+-- {{{ Cmus info
+musicicon = wibox.widget.imagebox()
+musicicon:set_image(beautiful.widget_music)
+-- Initialize widget
+cmus_widget = wibox.widget.textbox()
+-- Register widget
+vicious.register(cmus_widget, vicious.widgets.cmus,
+    function (widget, args)
+        if args["{status}"] == "Stopped" then
+            return " - "
+        else
+            return args["{status}"]..': '.. args["{artist}"]..' - '.. args["{title}"]..'  ###  '.. args["{genre}"]
+        end
+    end, 7)
+--}}}
+```
 Then look for mywibox defined somewhere in _rc.lua_ and add cmus_widget
 
 ```lua
@@ -98,4 +115,13 @@ Then look for mywibox defined somewhere in _rc.lua_ and add cmus_widget
         mytasklist[s],
         layout = awful.widget.layout.horizontal.rightleft
     }
+```
+Or for awesome 3.5:
+```lua
+    -- Widgets that are aligned to the right
+    local right_layout = wibox.layout.fixed.horizontal()
+    if s == 1 then right_layout:add(wibox.widget.systray()) end
+    right_layout:add(cmus_widget)
+    right_layout:add(mytextclock)
+    right_layout:add(mylayoutbox[s])
 ```
