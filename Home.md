@@ -16,5 +16,6 @@ This wiki is a place for all extensions / useful scripts / hints related to the 
 * [cmus-mediakeys](https://github.com/nogizhopaboroda/cmus-mediakeys): Control cmus playback using global mediakeys.
 * [cmus-bundler](https://github.com/nogizhopaboroda/cmus-bundler): A plugins and themes bundler for cmus.
 * [cmus-youtube](https://github.com/invicnaper/cmus-youtube): A patch that allows you to download and play youtube songs.
+* [spotify-dl](https://github.com/invicnaper/spotify-dl) : allows you to download spotify songs. You can play them using cmus .
 
 Patches to the cmus source code which are not applied are collected here: [Third party patches](http://github.com/cmus/cmus/wiki/external-patches).
