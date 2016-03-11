@@ -43,3 +43,4 @@ Next feature release
 * [ ] Expand resume capabilities to include index within playlist, such that quitting/restarting in playlist mode will continue playlist from resumed track, instead of starting from beginning of playlist after playing resumed track.
 * [ ] New field for date added to library, would allow creation of "Recently Added", etc playlists
 * [ ] Visualizer (Currently working on)
+* [ ] Soundcloud query and download
