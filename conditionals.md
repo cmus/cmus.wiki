@@ -18,3 +18,7 @@ format_playlist= %if(%or(%a,%l,%t),%-25%if(%{compilation},%A,%a) %3n. %t%if(%{co
 
 1. Is the proposed format acceptable?
 2. Should we use flex/bison to parse the language? (less error-prone and smaller code-base)
+
+---
+
+I'm rather fond of how Quod Libet handles tags: <https://quodlibet.readthedocs.org/en/latest/guide/tags/patterns.html> --- David
