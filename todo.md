@@ -43,3 +43,6 @@ Next feature release
 * [ ] New field for date added to library, would allow creation of "Recently Added", etc playlists
 * [ ] Visualizer (Currently working on)
 * [ ] Soundcloud query and download
+* [ ] BPM tag support
+* [ ] Precue listening on second sound device (basic functionality achievable via script)
+* [ ] Support for suspending curses UI to run a script on the terminal
