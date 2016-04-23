@@ -11,8 +11,8 @@ fi
 An alternative that uses tmux:
 
 ```bash
-if ! tmux has-session -t cmus; then
-    tmux new-session -s cmus -d "cmus $@"
+if ! tmux has-session -t cmus 2>/dev/null; then
+    tmux new-session -s cmus -d -n cmus -d "/usr/bin/cmus $@"
 fi
 tmux attach -d -t cmus
 ```
@@ -29,6 +29,12 @@ Now in cmus, set the q key to screen detach:
 
 ```
 :bind -f common q shell screen -d cmus
+```
+
+Tmux alternative:
+
+```
+:bind -f common q shell tmux detach-client -s cmus
 ```
 
 Finished! This way, if you press q cmus will simply go in the background (really fast), and by typing cmus in the shell you just resume where you left of. If you want to really quit cmus, you can simply enter
