@@ -8,6 +8,15 @@ if ! screen -r -D cmus >/dev/null ; then
 fi
 ```
 
+An alternative that uses tmux:
+
+```bash
+if ! tmux has-session -t cmus; then
+    tmux new-session -s cmus -d "cmus $@"
+fi
+tmux attach -d -t cmus
+```
+
 Make sure the script is executed instead of the normal binary by putting it at first position in your PATH variable, e.g. by setting
 
 ```bash
