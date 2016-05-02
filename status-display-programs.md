@@ -35,10 +35,11 @@ These scripts are invoked on any status change of the player. Usually they are u
   * Gaim: [cmus-updategaim.py](http://gitorious.org/cmus/cmus/blobs/master/contrib/cmus-updategaim.py)
   * Pidgin: [cmus-updatepidgin.py](http://gitorious.org/cmus/cmus/blobs/master/contrib/cmus-updatepidgin.py)
 
-Miscellaneous
+###Miscellaneous
 
   * Focus follows playback: [[cmus_follow_playback]]
   * Mac OS X: Send status updates to iTunes-aware apps - [[itunes_notify.c]]
+  * Album shuffle mode: [albumshuffle.sh](https://github.com/mjc-506/cmus-album-shuffle)
 
 ##Usage / Installation
 
