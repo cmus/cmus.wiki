@@ -42,3 +42,19 @@ Finished! This way, if you press q cmus will simply go in the background (really
 ```
 :quit
 ```
+
+
+Systemd unit, change "chip" by your username:
+```
+[Unit]
+Description=cmus
+
+[Service]
+Type=forking
+User=chip
+ExecStart=/usr/bin/screen -d -m -S cmus /usr/bin/cmus --listen /run/user/1000/cmus-socket
+Environment="HOME=/home/chip" "USERNAME=chip"
+
+[Install]
+WantedBy=multi-user.target
+```
