@@ -19,7 +19,7 @@ This section contains links to cmus reviews, blog posts, etc.
 * [linuxgruppe.blog.de](http://linuxgruppe.blog.de/2008/06/03/c-music-player-4264054/) (2008, german)
 * [brain-dump.org/blog](http://www.brain-dump.org/blog/entry/52) (2005)
 
-###External help
+### External help
 
 This section contains links to cmus help pages / wikis / hints, etc.
 
