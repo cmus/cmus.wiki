@@ -6,7 +6,7 @@ This page contains links to external bug report trackers and patches (mostly dis
 
 ### Version 2.4.3
 
-* Gentoo [package](http://packages.gentoo.org/package/media-sound/cmus), [bug reports](https://bugs.gentoo.org/buglist.cgi?bug_status=UNCONFIRMED&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&query_format=&short_desc_type=allwords&short_desc=cmus), [patches](http://sources.gentoo.org/cgi-bin/viewvc.cgi/gentoo-x86/media-sound/cmus/files/), [forum posts](https://forums.gentoo.org/search.php?search_terms=all&show_results=topics&mode=results&search_keywords=cmus)
+* Gentoo [package](https://packages.gentoo.org/package/media-sound/cmus), [bug reports](https://bugs.gentoo.org/buglist.cgi?bug_status=UNCONFIRMED&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&query_format=&short_desc_type=allwords&short_desc=cmus), [forum posts](https://forums.gentoo.org/search.php?search_terms=all&show_results=topics&mode=results&search_keywords=cmus)
 * Homebrew [formula](https://github.com/mxcl/homebrew/blob/master/Library/Formula/cmus.rb), [issues](https://github.com/mxcl/homebrew/issues/search?q=cmus&state=open&assignee=)
 * openSUSE (PackMan) [package](http://packman.links2linux.org/package/cmus)
 
