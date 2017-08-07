@@ -1,30 +1,18 @@
-Cmus doesn't support detaching natively. However, using screen and a shell script, you can have very similar behavior. Save this bash script under a directory in your PATH that is read before the directory where the 
-cmus binary is located, e.g. $HOME/bin/cmus:
+Cmus doesn't support detaching natively. However, using screen and a shell alias, you can have very similar behavior. Add the following line to a startup file of your shell, e.g. to $HOME/.profile
 
 ```bash
-#!/bin/bash
-if ! screen -r -D cmus >/dev/null ; then
-    screen -S cmus /usr/bin/cmus "$@"
-fi
+alias cmus='screen -q -r -D cmus || screen -S cmus $(which cmus)'
 ```
 
 An alternative that uses tmux:
 
 ```bash
-if ! tmux has-session -t cmus 2>/dev/null; then
-    tmux new-session -s cmus -d -n cmus -d "/usr/bin/cmus $@"
-fi
-tmux attach -d -t cmus
+alias cmus='tmux new-session -A -D -s cmus $(which cmus)'
 ```
-
-Make sure the script is executed instead of the normal binary by putting it at first position in your PATH variable, e.g. by setting
-
-```bash
-export PATH=$HOME/bin:$PATH
+Then reload the startup file either by restarting your shell, or by typing in:
 ```
-
-in your ~/.bashrc.
-
+$ source $HOME/.profile
+```
 Now in cmus, set the q key to screen detach:
 
 ```
