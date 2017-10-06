@@ -7,7 +7,7 @@ alias cmus='screen -q -r -D cmus || screen -S cmus $(which cmus)'
 An alternative that uses tmux:
 
 ```bash
-alias cmus='tmux new-session -A -D -s cmus $(which cmus)'
+alias cmus='tmux new-session -A -D -s cmus "$(which cmus)"'
 ```
 
 Then reload the startup file either by restarting your shell, or by typing in:
