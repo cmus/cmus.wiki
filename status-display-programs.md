@@ -20,7 +20,7 @@ These scripts are invoked on any status change of the player. Usually they are u
   * GNOME/Unity (via ''notify-send'' command) — [[status_diplay_notify_send.py]]
   * [[Awesome DM widget]]
   * Display status via desktop notification with album art [[cmus_status.py]]
-  * Gnome desktop notifications, based on cmus_status.py, [cmus_notify.py](https://gist.github.com/EmmaSimon/a617df1b86c558162e4c934ff65cebe1). It removes album art, but adds control buttons.
+  * Gnome desktop notifications, based on cmus_status.py, [cmus_notify.py](https://gist.github.com/EmmaSimon/a617df1b86c558162e4c934ff65cebe1). Includes album art and control buttons.
   * Mac OS X: simple GUI for cmus, provides playback commands, seek and volume adjust - Apple Remote control supported. - [[https://github.com/moonwave99/CMusRemote]]
   * Alternative status with album-art via desktop notification [[cmus_status.rb]]
   * [awesome](https://awesome.naquadah.org/)-WM-specific status display via desktop notification ([Naughty](http://awesome.naquadah.org/wiki/Naughty)), allowing cmus-specific placement, sizing, style etc. [[naughty_status.rb]]
