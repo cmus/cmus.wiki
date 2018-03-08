@@ -12,7 +12,7 @@ Next feature release
 * [ ] cuesheet (.flac + .cue) support
   * First implementation is already done — please test the current git version and report your experience!
 
-###Future
+### Future
 
 * [ ] AAC seeking
 * [ ] Browsing the shoutcast directory
