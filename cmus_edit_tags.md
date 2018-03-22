@@ -10,7 +10,7 @@ if [ -f "$file" ]
 then
          mrxvt -e /usr/bin/mp3info -i "$file" &
 else
-         echo "Oop, couldn't find selected track" >&2
+         echo "Oops, couldn't find selected track" >&2
 fi
 ```
 So download that (click the title/tab of the code section.) then rename it and make it executable:
