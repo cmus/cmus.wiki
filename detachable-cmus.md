@@ -10,6 +10,12 @@ An alternative that uses tmux:
 alias cmus='tmux new-session -A -D -s cmus "$(which cmus)"'
 ```
 
+Additionally, if you want to have cmus with tmux in more than one terminal you can use the following alias:
+```bash
+alias cmus='tmux attach-session -t cmus || tmux new-session -A -D -s cmus "$(which cmus)"'
+```
+
+
 Then reload the startup file either by restarting your shell, or by typing in:
 ```
 $ source $HOME/.profile
