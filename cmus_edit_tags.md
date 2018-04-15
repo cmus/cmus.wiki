@@ -26,6 +26,6 @@ Then you'll need to bind a key in cmus to call the script. Put this in your ~/.c
 bind common 0 shell ~/bin/cmus_edit_tags
 ```
 
-Replace the ”0” with the key you want to press.
+Replace the `0` with the key you want to press.
 
 Then restart cmus.
