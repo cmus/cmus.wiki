@@ -3,7 +3,7 @@ This page contains links to external bug report trackers and patches (mostly dis
 
 ### Version 2.7.1
 * Arch Linux [package](https://www.archlinux.org/packages/community/x86_64/cmus/), [forum posts](https://bbs.archlinux.org/search.php?action=search&keywords=cmus&author=&forum=-1&search_in=all&sort_by=0&sort_dir=DESC&show_as=topics)
-
+* NixOS [package](https://github.com/NixOS/nixpkgs/blob/aec217852f228fd6f923c0d32b94d78dee4ae5dc/pkgs/applications/audio/cmus/default.nix)
 ### Version 2.4.3
 
 * Gentoo [package](https://packages.gentoo.org/package/media-sound/cmus), [bug reports](https://bugs.gentoo.org/buglist.cgi?bug_status=UNCONFIRMED&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&query_format=&short_desc_type=allwords&short_desc=cmus), [forum posts](https://forums.gentoo.org/search.php?search_terms=all&show_results=topics&mode=results&search_keywords=cmus)
@@ -34,7 +34,6 @@ This page contains links to external bug report trackers and patches (mostly dis
 ### Older version
 
 * Mandriva (MandrivaUser.de) [2.3.3 rpm i586](ftp://ftp.mandrivauser.de/rpm/GPL/2010.2/i586/release/cmus-2.3.3-1mud2010.1.i586.rpm), [2.3.3 rpm x86_64](ftp://ftp.mandrivauser.de/rpm/GPL/2010.2/x86_64/release/cmus-2.3.3-1mud2010.1.x86_64.rpm)
-* NixOS [package](https://svn.nixos.org/repos/nix/nixpkgs/trunk/pkgs/applications/audio/cmus/default.nix)
 * Pardus Linux [package](http://packages.pardus.org.tr/contrib/source/cmus.html)
 
 ### See Also
