@@ -1,18 +1,20 @@
-To install one of the themes, copy the file into your cmus home directory, in most cases ~/.cmus. To use it, enter the following command:
+To install one of the themes, copy the file into your cmus configuration directory, `~/.cmus/` or `~/.config/cmus/` 
 
-```
+Then apply it with:
+
+```vim
 :colorscheme name_of_theme
 ```
 
 Some of these themes may require a terminal with 256 colors.
 
-### Itunes-like
+### iTunes-like
 
 white theme, 256 colors
 
 _itunes-like.theme_
 
-```
+```vim
 ### colors
 ### {{{
 set color_cmdline_bg=145
