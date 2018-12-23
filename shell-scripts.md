@@ -1,4 +1,4 @@
-##:shell
+## shell
 
 These scripts are meant to be executed from within cmus via the '':shell'' command. Usually they use cmus-remote to get information from cmus and execute commands / modify variables. The '':shell'' command was introduced in version 2.4.0, in older versions you have to call the scripts in a new terminal.
 
@@ -10,7 +10,7 @@ These scripts are meant to be executed from within cmus via the '':shell'' comma
   * [[cmus_edit_tags]]: Run a shell program on the selected track (eg to edit tags)
   * [[cmus_queue_bottom_top]]: Move a song at the bottom of the queue to the top
 
-##:run
+## run
 
 These scripts are meant to be executed from within cmus via the '':run'' command.
 
