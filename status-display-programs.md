@@ -32,6 +32,7 @@ These scripts are invoked on any status change of the player. Usually they are u
   * [cmus-cover-art](https://github.com/nogizhopaboroda/cmus-cover-art) - extract and display cover art of current track
   * Display status via desktop notification with album art [[cmus_status.py]]
   * [cmus-feh.sh](https://github.com/TiredSounds/cmus-scripts/blob/master/cmus-feh.sh) - Widely compatible script using 'feh' to display the image. Edit the resolution/offset to your needs. Use your window manager to manipulate the window automatically.
+  * [cmusCoversSDL](https://github.com/MyLegGuy/cmusCoversSDL) - find and display cover art in a standalone window.
 
 ### Instant messengers
 
