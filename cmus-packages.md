@@ -1,13 +1,16 @@
 This page contains links to external bug report trackers and patches (mostly distributions). WARNING: this page has not been updated for quite a long time.
 
+### Version 2.8.0
+* Homebrew [formula](https://github.com/Homebrew/homebrew-core/blob/master/Formula/cmus.rb), [issues](https://github.com/Homebrew/homebrew-core/issues/new?template=Reproducible-Bug-Report.md)
 
 ### Version 2.7.1
+
 * Arch Linux [package](https://www.archlinux.org/packages/community/x86_64/cmus/), [forum posts](https://bbs.archlinux.org/search.php?action=search&keywords=cmus&author=&forum=-1&search_in=all&sort_by=0&sort_dir=DESC&show_as=topics)
 * NixOS [package](https://github.com/NixOS/nixpkgs/blob/aec217852f228fd6f923c0d32b94d78dee4ae5dc/pkgs/applications/audio/cmus/default.nix)
+
 ### Version 2.4.3
 
 * Gentoo [package](https://packages.gentoo.org/package/media-sound/cmus), [bug reports](https://bugs.gentoo.org/buglist.cgi?bug_status=UNCONFIRMED&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&query_format=&short_desc_type=allwords&short_desc=cmus), [forum posts](https://forums.gentoo.org/search.php?search_terms=all&show_results=topics&mode=results&search_keywords=cmus)
-* Homebrew [formula](https://github.com/mxcl/homebrew/blob/master/Library/Formula/cmus.rb), [issues](https://github.com/mxcl/homebrew/issues/search?q=cmus&state=open&assignee=)
 * openSUSE (PackMan) [package](http://packman.links2linux.org/package/cmus)
 
 ### Version 2.4.2
