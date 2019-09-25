@@ -15,6 +15,10 @@ Additionally, if you want to have cmus with tmux in more than one terminal you c
 alias cmus='tmux attach-session -t cmus || tmux new-session -A -D -s cmus "$(which cmus)"'
 ```
 
+If you're an existing tmux user, you should use the following alias:
+```bash
+alias cmus='tmux new-session -s cmus -d "$(which cmus)" 2> /dev/null; tmux switch-client -t cmus'
+```
 
 Then reload the startup file either by restarting your shell, or by typing in:
 ```
@@ -31,6 +35,13 @@ Tmux alternative:
 ```
 :bind -f common q shell tmux detach-client -s cmus
 ```
+
+And for existing tmux users:
+
+```
+:bind -f common q shell tmux switch-client -l
+```
+
 
 Finished! This way, if you press q cmus will simply go in the background (really fast), and by typing cmus in the shell you just resume where you left of. If you want to really quit cmus, you can simply enter
 
