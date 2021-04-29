@@ -20,5 +20,6 @@ This wiki is a place for all extensions / useful scripts / hints related to the 
 * [cmus-osx](https://github.com/azadkuh/cmus-osx): controls cmus playback using media keys and integrates `OS X` notification center into cmus.
 * [cmusie](http://github.com/nkanaev/cmusie): macos app to control cmus playback using the ui and/or media keys.
 * [cmus-dynamiclistfm](https://github.com/guxsousa/cmus-dynamiclistfm): a mini-extension that generates a *playlist* based on `LastFm` database.
+* [Gunqqer's Scripts](https://github.com/gunqqer/musicScripts): Multiple music scripts, mainly ones that display album art in a terminal using MPRIS.
 
 Patches to the cmus source code which are not applied are collected here: [Third party patches](http://github.com/cmus/cmus/wiki/external-patches).
