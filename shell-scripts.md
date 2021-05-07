@@ -15,3 +15,9 @@ These scripts are meant to be executed from within cmus via the '':shell'' comma
 These scripts are meant to be executed from within cmus via the '':run'' command.
 
   * [[cmus_queue_randomly|cmus_enqueue_randomly]]: Enqueue albums/tracks in random order
+
+## outside of cmus
+
+These scripts are meant to be executed in any shell outside of cmus.
+
+  * [[cmus_music_monitor]]: Script to log songs and their metadata listened to and save to a .csv
