@@ -1,4 +1,4 @@
-# Cmus Music Monitor
+# [Cmus Music Monitor](https://github.com/benarmstead/cmus-music-monitor)
 
 ---
 
