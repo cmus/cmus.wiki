@@ -6,7 +6,7 @@ These scripts are invoked on any status change of the player. Usually they are u
   * [cmusfm](https://github.com/Arkq/cmusfm): a simple scrobbler written in C with Scrobbling 2.0 protocol support
   * [cmus_lastfmsubmit](http://github.com/cmus/cmus/wiki/cmus_lastfmsubmit): a simple script that allows cmus to scrobble to [lastfmsubmitd](http://www.red-bean.com/decklin/lastfmsubmitd/).
   * [cmuslastfm](http://dp.nonoo.hu/scrobbling-from-command-line/): a scrobbler in PHP, with ID3 tag v1/v2 and now playing support
-  * [cmus-status-scrobbler](https://github.com/vjeranc/cmus-status-scrobbler): a simple standalone script with offline mode scrobbling to multiple servers
+  * [cmus-status-scrobbler](https://github.com/vjeranc/cmus-status-scrobbler): a simple standalone Python 3 program with offline mode scrobbling to multiple servers
 ### Dynamic playlists
 
   * [cmus_add_similar](http://github.com/weisslj/cmus_lastfm_autoadd): uses Last.fm similar artists to fill the playlist or play queue ([cmus_add_similar.py](http://github.com/weisslj/cmus_lastfm_autoadd/raw/master/cmus_add_similar.py)).
