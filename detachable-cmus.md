@@ -1,23 +1,23 @@
 Cmus doesn't support detaching natively. However, using screen and a shell alias, you can have very similar behavior. Add the following line to a startup file of your shell, e.g. to $HOME/.profile
 
 ```bash
-alias cmus='screen -q -r -D cmus || screen -S cmus $(which cmus)'
+alias cmus='screen -q -r -D cmus || screen -S cmus $(which --skip-alias cmus)'
 ```
 
 An alternative that uses tmux:
 
 ```bash
-alias cmus='tmux new-session -A -D -s cmus "$(which cmus)"'
+alias cmus='tmux new-session -A -D -s cmus "$(which --skip-alias cmus)"'
 ```
 
 Additionally, if you want to have cmus with tmux in more than one terminal you can use the following alias:
 ```bash
-alias cmus='tmux attach-session -t cmus || tmux new-session -A -D -s cmus "$(which cmus)"'
+alias cmus='tmux attach-session -t cmus || tmux new-session -A -D -s cmus "$(which --skip-alias cmus)"'
 ```
 
 If you're an existing tmux user, you should use the following alias:
 ```bash
-alias cmus='tmux new-session -s cmus -d "$(which cmus)" 2> /dev/null; tmux switch-client -t cmus'
+alias cmus='tmux new-session -s cmus -d "$(which --skip-alias cmus)" 2> /dev/null; tmux switch-client -t cmus'
 ```
 
 Then reload the startup file either by restarting your shell, or by typing in:
