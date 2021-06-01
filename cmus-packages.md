@@ -2,8 +2,7 @@ This page contains links to external bug report trackers and patches (mostly dis
 
 ---
 
-@pgaskin also has periodically updated packages of [cmus master + some pending PRs](https://github.com/pgaskin/cmus/tree/exp) for [Debian](https://github.com/pgaskin/cmus/actions?query=workflow%3A%22Debian+Package%22+branch%3Adebian-package-exp+is%3Asuccess) and [Fedora]
-(https://github.com/pgaskin/rpms).
+@pgaskin also has periodically updated packages of [cmus master + some pending PRs](https://github.com/pgaskin/cmus/tree/exp) for [Debian](https://github.com/pgaskin/cmus/actions?query=workflow%3A%22Debian+Package%22+branch%3Adebian-package-exp+is%3Asuccess) and [Fedora](https://github.com/pgaskin/rpms).
 
 ---
 
