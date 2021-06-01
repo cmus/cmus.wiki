@@ -1,5 +1,12 @@
 This page contains links to external bug report trackers and patches (mostly distributions). WARNING: this page has not been updated for quite a long time.
 
+---
+
+@pgaskin also has periodically updated packages of [cmus master + some pending PRs](https://github.com/pgaskin/cmus/tree/exp) for [Debian](https://github.com/pgaskin/cmus/actions?query=workflow%3A%22Debian+Package%22+branch%3Adebian-package-exp+is%3Asuccess) and [Fedora]
+(https://github.com/pgaskin/rpms).
+
+---
+
 ### Version 2.8.0
 * Homebrew [formula](https://github.com/Homebrew/homebrew-core/blob/master/Formula/cmus.rb), [issues](https://github.com/Homebrew/homebrew-core/issues/new?template=Reproducible-Bug-Report.md)
 
