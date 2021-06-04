@@ -1,7 +1,7 @@
 This wiki is a place for all extensions / useful scripts / hints related to the [C* Music Player](http://cmus.github.io). Everyone is welcome to add useful information!
 
 * [Packages, external bug reports and patches](http://github.com/cmus/cmus/wiki/cmus-packages)
-* [Roadmap / Wishlist / TODO](http://github.com/cmus/cmus/wiki/todo)
+* [Roadmap / Wishlist / TODO (OLD)](https://github.com/cmus/cmus/wiki/todo-(outdated))
 * [Reviews / External help](http://github.com/cmus/cmus/wiki/reviews)
 
 ### Extensions / useful scripts
