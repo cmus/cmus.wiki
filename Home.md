@@ -28,6 +28,7 @@
 * [cmus-bundler](https://github.com/nogizhopaboroda/cmus-bundler): A plugins and themes bundler for cmus.
 * [cmus-youtube](https://github.com/invicnaper/cmus-youtube): A patch that allows you to download and play youtube songs.
 * [spotify-dl](https://github.com/invicnaper/spotify-dl): allows you to download spotify songs. You can play them using cmus.
+* [Tidal-Media-Downloader](https://github.com/yaronzz/Tidal-Media-Downloader): allows you to download Tidal songs. You can play them using cmus.
 * [cmus-osx](https://github.com/azadkuh/cmus-osx): controls cmus playback using media keys and integrates `OS X` notification center into cmus.
 * [cmusie](http://github.com/nkanaev/cmusie): macos app to control cmus playback using the ui and/or media keys.
 * [cmus-dynamiclistfm](https://github.com/guxsousa/cmus-dynamiclistfm): a mini-extension that generates a *playlist* based on `LastFm` database.
