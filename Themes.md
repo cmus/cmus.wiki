@@ -1,4 +1,4 @@
-To install one of the themes, copy the file into your cmus configuration directory, `/usr/share/cmus/` 
+To install one of the themes, copy the file into your cmus configuration directory, `$XDG_CONFIG_HOME/cmus` (`~/.config/cmus`) 
 
 Then apply it with:
 
