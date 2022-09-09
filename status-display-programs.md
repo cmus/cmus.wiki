@@ -29,6 +29,7 @@ These scripts are invoked on any status change of the player. Usually they are u
   * For [dwm](http://dwm.suckless.org/) users: [xsetcmus.sh](https://github.com/ronno/scripts/blob/master/xsetcmus.sh) is shell script that echos the currently playing track data, which can be easily piped though xsetroot to display in the status bar.
   * [CmusNotify](https://github.com/sebojanko/CmusNotify), now playing notifications written in golang
   * [cmus-notify](https://github.com/mathieu-lemay/cmus-notify): Simple Rust app to show notifications.
+  * [cmushnotify](https://github.com/Dimithrandir/cmushnotify): Shell script for showing notifications with album art.
 
 ### Album Art Display
   * [cmus-cover-art](https://github.com/nogizhopaboroda/cmus-cover-art) - extract and display cover art of current track
