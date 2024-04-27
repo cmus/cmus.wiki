@@ -1,5 +1,6 @@
 This section contains links to cmus reviews, blog posts, etc.
 
+* [Playing Audio Files From the Linux Command Line](https://www.baeldung.com/linux/play-audio-files-command-line)  (2024)
 * [matthieukeller.com](http://matthieukeller.com/2015/01/compiling-cmus-for-cygwin.html) (2015)
 * [askubuntu.com](https://askubuntu.com/questions/44443/command-line-audio-players/) (2011)
 * [mygeekopinions.blogspot.com](http://mygeekopinions.blogspot.com/2011/05/install-cmus-in-ubuntu-fully-featured.html) (2011)
