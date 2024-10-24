@@ -38,6 +38,7 @@ These scripts are invoked on any status change of the player. Usually they are u
   * [cmusCoversSDL](https://github.com/MyLegGuy/cmusCoversSDL) - find and display cover art in a standalone window.
   * [cmus-swift](https://github.com/Coreball/cmus-swift) - Apple macOS album art and remote controls in SwiftUI
   * [cmus-rg](https://notabug.org/strlst/cmus-rg) - a simple graphical cmus status display in C using SDL2
+  * [cmus_sixel](https://github.com/S22F5/cmus_sixel) - display playing song cover art using sixels 
 
 ### Instant messengers
 
