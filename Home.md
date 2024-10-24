@@ -1,8 +1,8 @@
 ### cmus 2.9.1 «2k21» (Stable Version)
 
-<a href="https://github.com/cmus/cmus/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/cmus/cmus/releases">cmus for Mac</a>
+<a href="https://github.com/cmus/cmus/releases"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Apple_Computer_Logo_rainbow.svg/698px-Apple_Computer_Logo_rainbow.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/cmus/cmus/releases">cmus for Mac</a>
 
-<a href="https://github.com/cmus/cmus/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/cmus/cmus/releases">cmus for Linux</a>
+<a href="https://github.com/cmus/cmus/releases"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Tux.svg/405px-Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/cmus/cmus/releases">cmus for Linux</a>
 
 
 
