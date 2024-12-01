@@ -19,6 +19,7 @@
 * [Remote control frontends](http://github.com/cmus/cmus/wiki/remote-control): Frontends for remote controlling cmus.
 * [Themes](http://github.com/cmus/cmus/wiki/themes): Color themes for cmus
 * [Detachable cmus](http://github.com/cmus/cmus/wiki/detachable-cmus): Detach cmus in the background (aka “daemon” mode)
+* [cmus-auto-lyrics](https://github.com/mzivic7/cmus-auto-lyrics): Curses based lyrics display and fetcher with auto scroll and tag support.
 * [cmus-lyrics](https://github.com/hakerdefo/cmus-lyrics): A simple bash script that fetches the lyrics of currently playing song.
 * [lyvi](http://ok100.github.com/lyvi/): A lyrics-viewer that connects to cmus and many other players (using libglyr)
 * [cmus-sync](https://github.com/samhal/cmus-sync): Synchronize a mobile device with the cmus playlist.
@@ -27,6 +28,7 @@
 * [cmus-youtube](https://github.com/invicnaper/cmus-youtube): A patch that allows you to download and play youtube songs.
 * [spotify-dl](https://github.com/invicnaper/spotify-dl): allows you to download spotify songs. You can play them using cmus.
 * [Tidal-Media-Downloader](https://github.com/yaronzz/Tidal-Media-Downloader): allows you to download Tidal songs. You can play them using cmus.
+* [cmus-rpc-py](https://github.com/mzivic7/cmus-rpc-py): Discord Rich Presence integration for cmus music player.
 * [cmus-osx](https://github.com/azadkuh/cmus-osx): controls cmus playback using media keys and integrates `OS X` notification center into cmus.
 * [cmusie](http://github.com/nkanaev/cmusie): macos app to control cmus playback using the ui and/or media keys.
 * [cmus-dynamiclistfm](https://github.com/guxsousa/cmus-dynamiclistfm): a mini-extension that generates a *playlist* based on `LastFm` database.
