@@ -61,6 +61,7 @@ main "$1"
 ## SXHKDRC
 Here's how you might use it, using a few programs:
 
+* [sxhkd](https://github.com/baskerville/sxhkd) (a hotkey manager for X11)
 * [dmenu](https://tools.suckless.org/dmenu)
 * libnotify (probably from your package manager)
 
