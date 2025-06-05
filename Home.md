@@ -29,6 +29,7 @@
 * [spotify-dl](https://github.com/invicnaper/spotify-dl): allows you to download spotify songs. You can play them using cmus.
 * [Tidal-Media-Downloader](https://github.com/yaronzz/Tidal-Media-Downloader): allows you to download Tidal songs. You can play them using cmus.
 * [cmus-rpc-py](https://github.com/mzivic7/cmus-rpc-py): Discord Rich Presence integration for cmus music player.
+* [spectroterm](https://github.com/mzivic7/spectroterm): Curses based terminal spectrum analyzer for currently playing audio.
 * [cmus-osx](https://github.com/azadkuh/cmus-osx): controls cmus playback using media keys and integrates `OS X` notification center into cmus.
 * [cmusie](http://github.com/nkanaev/cmusie): macos app to control cmus playback using the ui and/or media keys.
 * [cmus-dynamiclistfm](https://github.com/guxsousa/cmus-dynamiclistfm): a mini-extension that generates a *playlist* based on `LastFm` database.
