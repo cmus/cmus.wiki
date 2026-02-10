@@ -22,6 +22,7 @@
 * [cmus-auto-lyrics](https://github.com/mzivic7/cmus-auto-lyrics): Curses based lyrics display and fetcher with auto scroll and tag support.
 * [cmus-lyrics](https://github.com/hakerdefo/cmus-lyrics): A simple bash script that fetches the lyrics of currently playing song.
 * [lyvi](http://ok100.github.com/lyvi/): A lyrics-viewer that connects to cmus and many other players (using libglyr)
+* [lyrus](https://github.com/Ja4e/lyrus): A curse lyrics-viewer that connects to cmus and many other players
 * [cmus-sync](https://github.com/samhal/cmus-sync): Synchronize a mobile device with the cmus playlist.
 * [cmus-mediakeys](https://github.com/nogizhopaboroda/cmus-mediakeys): Control cmus playback using global mediakeys.
 * [cmus-bundler](https://github.com/nogizhopaboroda/cmus-bundler): A plugins and themes bundler for cmus.
