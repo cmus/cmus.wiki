@@ -14,6 +14,7 @@
 
 ### Extensions / useful scripts
 
+* [Android port](https://github.com/pgaskin/cmus-android): With system integration and touch-friendly native controls.
 * [Status display programs](http://github.com/cmus/cmus/wiki/status-display-programs): Programs that display the current song or use this information to do other useful stuff.
 * [Bindable scripts](http://github.com/cmus/cmus/wiki/shell-scripts): Programs that are meant to be executed from within cmus and optionally bound to a key.
 * [Remote control frontends](http://github.com/cmus/cmus/wiki/remote-control): Frontends for remote controlling cmus.
